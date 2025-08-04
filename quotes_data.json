@@ -1,0 +1,177 @@
+[
+  {
+    "id": "1",
+    "quote": "The only limit to our realization of tomorrow is our doubts of today.",
+    "author": "Franklin D. Roosevelt",
+    "type": "motivational",
+    "image_url": "https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+  },
+  {
+    "id": "2",
+    "quote": "In the middle of every difficulty lies opportunity.",
+    "author": "Albert Einstein",
+    "type": "motivational",
+    "image_url": "https://images.unsplash.com/photo-1494526585095-c41746248156"
+  },
+  {
+    "id": "3",
+    "quote": "Happiness depends upon ourselves.",
+    "author": "Aristotle",
+    "type": "philosophical",
+    "image_url": "https://images.unsplash.com/photo-1500534623283-312aade485b7"
+  },
+  {
+    "id": "4",
+    "quote": "You miss 100% of the shots you don’t take.",
+    "author": "Wayne Gretzky",
+    "type": "motivational",
+    "image_url": "https://images.unsplash.com/photo-1517423440428-a5a00ad493e8"
+  },
+  {
+    "id": "5",
+    "quote": "Life is what happens when you’re busy making other plans.",
+    "author": "John Lennon",
+    "type": "life",
+    "image_url": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d"
+  },
+  {
+    "id": "6",
+    "quote": "Do not watch the clock. Do what it does. Keep going.",
+    "author": "Sam Levenson",
+    "type": "motivational",
+    "image_url": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91"
+  },
+  {
+    "id": "7",
+    "quote": "Success usually comes to those who are too busy to be looking for it.",
+    "author": "Henry David Thoreau",
+    "type": "success",
+    "image_url": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564"
+  },
+  {
+    "id": "8",
+    "quote": "Don't be afraid to give up the good to go for the great.",
+    "author": "John D. Rockefeller",
+    "type": "motivational",
+    "image_url": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5"
+  },
+  {
+    "id": "9",
+    "quote": "I find that the harder I work, the more luck I seem to have.",
+    "author": "Thomas Jefferson",
+    "type": "success",
+    "image_url": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d"
+  },
+  {
+    "id": "10",
+    "quote": "It always seems impossible until it’s done.",
+    "author": "Nelson Mandela",
+    "type": "motivational",
+    "image_url": "https://images.unsplash.com/photo-1469474968028-56623f02e42e"
+  },
+  {
+    "id": "11",
+    "quote": "Change your thoughts and you change your world.",
+    "author": "Norman Vincent Peale",
+    "type": "motivational",
+    "image_url": "https://images.unsplash.com/photo-1533499513792-3e2c9e7f0d5f"
+  },
+  {
+    "id": "12",
+    "quote": "Believe you can and you're halfway there.",
+    "author": "Theodore Roosevelt",
+    "type": "motivational",
+    "image_url": "https://images.unsplash.com/photo-1502764613149-7f1d229e230f"
+  },
+  {
+    "id": "13",
+    "quote": "Act as if what you do makes a difference. It does.",
+    "author": "William James",
+    "type": "motivational",
+    "image_url": "https://images.unsplash.com/photo-1490645935967-10de6ba17061"
+  },
+  {
+    "id": "14",
+    "quote": "Dream big and dare to fail.",
+    "author": "Norman Vaughan",
+    "type": "motivational",
+    "image_url": "https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0"
+  },
+  {
+    "id": "15",
+    "quote": "What you get by achieving your goals is not as important as what you become by achieving your goals.",
+    "author": "Zig Ziglar",
+    "type": "motivational",
+    "image_url": "https://images.unsplash.com/photo-1469474968028-56623f02e42e"
+  },
+  {
+    "id": "16",
+    "quote": "The future belongs to those who believe in the beauty of their dreams.",
+    "author": "Eleanor Roosevelt",
+    "type": "motivational",
+    "image_url": "https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+  },
+  {
+    "id": "17",
+    "quote": "Start where you are. Use what you have. Do what you can.",
+    "author": "Arthur Ashe",
+    "type": "motivational",
+    "image_url": "https://images.unsplash.com/photo-1494526585095-c41746248156"
+  },
+  {
+    "id": "18",
+    "quote": "Success is not how high you have climbed, but how you make a positive difference to the world.",
+    "author": "Roy T. Bennett",
+    "type": "success",
+    "image_url": "https://images.unsplash.com/photo-1500534623283-312aade485b7"
+  },
+  {
+    "id": "19",
+    "quote": "It does not matter how slowly you go as long as you do not stop.",
+    "author": "Confucius",
+    "type": "motivational",
+    "image_url": "https://images.unsplash.com/photo-1517423440428-a5a00ad493e8"
+  },
+  {
+    "id": "20",
+    "quote": "The best way to predict the future is to create it.",
+    "author": "Peter Drucker",
+    "type": "motivational",
+    "image_url": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d"
+  },
+  {
+    "id": "21",
+    "quote": "You are never too old to set another goal or to dream a new dream.",
+    "author": "C.S. Lewis",
+    "type": "motivational",
+    "image_url": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91"
+  },
+  {
+    "id": "22",
+    "quote": "Everything you’ve ever wanted is on the other side of fear.",
+    "author": "George Addair",
+    "type": "motivational",
+    "image_url": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564"
+  },
+  {
+    "id": "23",
+    "quote": "Opportunities don't happen. You create them.",
+    "author": "Chris Grosser",
+    "type": "motivational",
+    "image_url": "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5"
+  },
+  {
+    "id": "24",
+    "quote": "Success is not in what you have, but who you are.",
+    "author": "Bo Bennett",
+    "type": "success",
+    "image_url": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d"
+  },
+  {
+    "id": "25",
+    "quote": "Do what you can with all you have, wherever you are.",
+    "author": "Theodore Roosevelt",
+    "type": "motivational",
+    "image_url": "https://images.unsplash.com/photo-1469474968028-56623f02e42e"
+  }
+]
